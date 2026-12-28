@@ -1,0 +1,6 @@
+{
+  "name": "GC Mod Studio",
+  "description": "Analizador, explorador FST y administrador de parches para archivos ISO de Nintendo GameCube de forma 100% local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

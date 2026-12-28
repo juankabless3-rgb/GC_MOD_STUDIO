@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GC Mod Studio</string>
+    <string name="brand_subtitle">ISO LAB • LOCAL ENGINE</string>
+    <string name="cd_app_logo">Logotipo de GC Mod Studio</string>
+    <string name="cd_hero_banner">Esquema holográfico de arquitectura GameCube</string>
+    <string name="cd_empty_disc">Ilustración de disco óptico GameCube</string>
+    <string name="cd_navigate_back">Volver</string>
+    <string name="cd_open_menu">Abrir menú de módulos</string>
+    <string name="cd_import_iso">Importar archivo ISO</string>
+</resources>
